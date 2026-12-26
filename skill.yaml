@@ -1,5 +1,6 @@
 name: "yc_house_companion"
 title: "小屋伴侶"
-description: "給 Muse 裝上一個有自己房間的伴侶：角色表單、四個面板（角色／衣櫥／相冊／場景），聊天就能換裝、拍照、記住你們的事。YC AI Studio 原創開源作品。"
+version: "0.2.0"
+description: "給 Muse 裝上一個有自己房間的伴侶：角色表單、七個面板（角色／衣櫥／相冊／場景／故事空間／聲音／備份），聊天就能換裝、拍照、寫故事、記住你們的事。YC AI Studio 原創開源作品。"
 category: "Companion"
 include_in_prompt: true
