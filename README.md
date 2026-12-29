@@ -7,15 +7,21 @@
 
 如果 Muse 能讀取 GitHub，直接把下面這句貼給你的 Muse，不用自己下載。若平台無法讀取，可下載檔案後提供給 Muse。
 
-**新安裝：**
+**新安裝伴侶小屋（主體）：**
 ```
 幫我安裝小屋主體，安裝完成再讓我選擇擴充功能：https://github.com/yuchenwung838-debug/yc-house-companion
 ```
 
-**從 v0.2 無痛升級核心功能（原本資料與記憶都保留）：**
+**從 v0.2／v0.3 無痛升級到 v0.4.0（原本資料與記憶都保留，非強制）：**
 ```
-幫我把小屋伴侶升級到 v0.3，保留原本所有資料與記憶：https://github.com/yuchenwung838-debug/yc-house-companion
+幫我把小屋伴侶升級到 v0.4.0，保留原本所有資料與記憶：https://github.com/yuchenwung838-debug/yc-house-companion
 ```
+
+**只想要專職秘書，不裝伴侶小屋：**
+```
+請只安裝通用工作秘書包，直接讀取 SECRETARY-ADOPT.md，先提供第一階段工作設定表單，不安裝伴侶小屋：https://github.com/yuchenwung838-debug/yc-house-companion/blob/main/SECRETARY-ADOPT.md
+```
+此路徑不需要主體包，不會建立伴侶人格、私人相冊或故事空間。
 
 ## 誰做的？
 
@@ -45,7 +51,7 @@ YC AI Studio。白天開貨車、晚上玩 AI 的實驗紀錄。
 
 小屋主體已整合 v0.1、v0.2、v0.3 與後續短聊／長寫、五組拍照鏡頭補強。七個面板及基本功能一次安裝，不需要逐版升級，也不依賴擴充。
 
-[主體包 ZIP](YC-House-Core-v0.4.0.zip) 可單獨下載；不必下載任何擴充。
+[主體包 ZIP](https://raw.githubusercontent.com/yuchenwung838-debug/yc-house-companion/main/YC-House-Core-v0.4.0.zip) 可單獨下載；不必下載任何擴充。
 
 主體完成後，Muse 只詢問一次這兩個選配；可以只選其一、兩個都選，或先不裝：
 
@@ -56,11 +62,11 @@ YC AI Studio。白天開貨車、晚上玩 AI 的實驗紀錄。
 
 服裝庫使用第三方 `ai-pose-gallery` MCP；連接前由使用者確認服務、工具與權限。沒有接上照樣可用自由穿搭描述和五組鏡頭預設。秘書包是通用版本，不包含任何預設私人社群帳號、金鑰、工作記憶或啟用排程。
 
-**既有使用者不用重新安裝或升級主體**，想加裝時直接貼所選擴充入口給 Muse，說「只安裝這項擴充，保留原本小屋與記憶」。擴充另有 [服裝庫 ZIP](YC-House-Wardrobe-Addon-v0.1.0.zip) 與 [秘書 ZIP](YC-House-Secretary-Addon-v0.1.0.zip)。若舊版尚無外部服裝聯動，可先選擇性更新相關核心規則，無須重建角色。未選擴充不載入其規則，也不啟用任何外部連接或工作排程。
+**既有使用者不用重新安裝或升級主體**，想加裝時直接貼所選擴充入口給 Muse，說「只安裝這項擴充，保留原本小屋與記憶」。擴充另有 [服裝庫 ZIP](https://raw.githubusercontent.com/yuchenwung838-debug/yc-house-companion/main/YC-House-Wardrobe-Addon-v0.1.0.zip) 與 [秘書 ZIP](https://raw.githubusercontent.com/yuchenwung838-debug/yc-house-companion/main/YC-House-Secretary-Addon-v0.1.0.zip)。若舊版尚無外部服裝聯動，可先選擇性更新相關核心規則，無須重建角色。未選擴充不載入其規則，也不啟用任何外部連接或工作排程。
 
 ## 怎麼裝？
 
-最簡單：用上面「不懂 GitHub？免下載，複製貼上就能用」那兩句，整句貼給 Muse。
+最簡單：用上面「不懂 GitHub？免下載，複製貼上就能用」選擇對應的安裝指令，整句貼給 Muse。
 
 也可以：
 1. 下載這個技能包
@@ -68,7 +74,7 @@ YC AI Studio。白天開貨車、晚上玩 AI 的實驗紀錄。
 3. 填角色表單，傳一張參考圖
 4. 主體完成後，可選擴充或直接開始聊天
 
-已經有伴侶角色的也不用怕，安裝或從 v0.2 升級時會先確認，舊資料、照片、記憶都保留，不會被洗掉，缺的面板補建就好。
+已經有伴侶角色的也不用怕，安裝或從 v0.2／v0.3 升級到 v0.4.0 時會先確認，舊資料、照片、記憶都保留，不會被洗掉，缺的面板補建就好。
 
 ## 資料存哪？
 
@@ -91,6 +97,7 @@ YC AI Studio。白天開貨車、晚上玩 AI 的實驗紀錄。
 - 自動備份：關（你開了才排程）
 
 ## v0.4.0 模組整合版
+- 2026-12-29 安裝文件修正版：ZIP 直連、主體文件一致性、無痛升級與純秘書入口。
 - 保留既有主體全部功能、七面板及短聊／長寫與五組鏡頭預設。
 - 服裝姿勢庫、通用工作秘書分開選配；新安裝主體完成才提示選單。
 - 既有使用者可只加裝擴充，不自動更新主體或發出更新通知。
