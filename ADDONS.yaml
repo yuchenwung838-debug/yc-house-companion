@@ -1,0 +1,15 @@
+version: "0.4.0"
+core: SKILL.md
+default: none
+auto_install: false
+addons:
+  - id: wardrobe
+    title: 服裝與姿勢庫
+    entry: https://github.com/yuchenwung838-debug/yc-house-companion/blob/main/WARDROBE-ADOPT.md
+    package: https://github.com/yuchenwung838-debug/yc-house-companion/blob/main/YC-House-Wardrobe-Addon-v0.1.0.zip
+    optional: true
+  - id: secretary
+    title: 工作秘書包
+    entry: https://github.com/yuchenwung838-debug/yc-house-companion/blob/main/SECRETARY-ADOPT.md
+    package: https://github.com/yuchenwung838-debug/yc-house-companion/blob/main/YC-House-Secretary-Addon-v0.1.0.zip
+    optional: true
